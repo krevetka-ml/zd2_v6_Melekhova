@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#080E1C"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="RELAX"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/textQuote"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="24dp"
+            android:gravity="center"
+            android:text="Загружаем цитату..."
+            android:textColor="#AFC8FF"
+            android:textSize="11sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/buttonAdd"
+                android:layout_width="76dp"
+                android:layout_height="76dp"
+                android:layout_margin="12dp"
+                android:background="@drawable/circle_button"
+                android:contentDescription="Добавить занятие"
+                android:padding="22dp"
+                android:scaleType="center"
+                android:src="@android:drawable/ic_input_add"
+                android:tint="#FFFFFF" />
+
+            <ImageButton
+                android:id="@+id/buttonActivities"
+                android:layout_width="76dp"
+                android:layout_height="76dp"
+                android:layout_margin="12dp"
+                android:background="@drawable/circle_button"
+                android:contentDescription="Мои занятия"
+                android:padding="22dp"
+                android:scaleType="center"
+                android:src="@android:drawable/ic_menu_agenda"
+                android:tint="#FFFFFF" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

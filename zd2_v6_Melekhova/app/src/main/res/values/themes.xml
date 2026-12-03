@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Relax" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#080E1C</item>
+        <item name="android:colorAccent">#568BFA</item>
+    </style>
+
+    <style name="Theme.Relax.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#080E1C</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher</item>
+        <item name="windowSplashScreenIconBackgroundColor">#080E1C</item>
+        <item name="postSplashScreenTheme">@style/Theme.Relax</item>
+    </style>
+
+</resources>
